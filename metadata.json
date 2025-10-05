@@ -1,0 +1,5 @@
+{
+  "name": "TaxEase",
+  "description": "An AI-powered tax filing web application designed for salaried professionals, freelancers, and small business owners in India. It features OCR document parsing, AI guidance, an expense tracker, and a community forum, all powered by the Google Gemini API.",
+  "requestFramePermissions": []
+}
